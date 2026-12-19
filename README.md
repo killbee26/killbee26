@@ -1,16 +1,28 @@
-## Hi there 👋
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=killbee26"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=killbee26&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=killbee26&mode=dark&v=2026-11-11" width="100%" alt="killbee26's repositories as a metro map, one line per language" />
+</picture></a>
 
-<!--
-**killbee26/killbee26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=killbee26&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=killbee26&mode=dark&v=2026-11-11" width="100%" alt="About killbee26: Open-source maintainer" />
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/killbee26/chatbot_v2.1"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=0&r=chatbot_v2.1&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=0&r=chatbot_v2.1&mode=dark&v=2026-11-11" width="49%" alt="chatbot_v2.1: " /></picture></a> <a href="https://github.com/killbee26/NLP-fake-article-detector"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=1&r=NLP-fake-article-detector&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=1&r=NLP-fake-article-detector&mode=dark&v=2026-11-11" width="49%" alt="NLP-fake-article-detector: " /></picture></a>
+<a href="https://github.com/killbee26/NLP-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=2&r=NLP-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=2&r=NLP-project&mode=dark&v=2026-11-11" width="49%" alt="NLP-project: " /></picture></a> <a href="https://github.com/killbee26/RS-BLOG_RCM"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=3&r=RS-BLOG_RCM&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=killbee26&i=3&r=RS-BLOG_RCM&mode=dark&v=2026-11-11" width="49%" alt="RS-BLOG_RCM: " /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=killbee26&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=killbee26&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, JavaScript, Python, Kotlin, CSS, HTML" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=killbee26&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=killbee26&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<a href="https://github.com/killbee26">GitHub</a>
+
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=killbee26">GitSkins</a></sub>
